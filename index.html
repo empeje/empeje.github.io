@@ -14,9 +14,7 @@
       <a class="brand" href="#top" aria-label="Abdu Códigos, home">Abdu <span>"Códigos"</span></a>
       <nav>
         <a href="#gallery">Gallery</a>
-        <a href="#research">Research</a>
-        <a href="#works">Works</a>
-        <a href="https://github.com/empeje" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#research">Research</a>        <a href="https://github.com/empeje" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a class="btn small" href="https://mpj.io" target="_blank" rel="noopener noreferrer">mpj.io</a>
       </nav>
     </div>
@@ -123,7 +121,7 @@
           </div>
         </article>
 
-        <article class="card">
+        <article class="card extra">
           <a class="shot" href="https://webpigram.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
             <img src="assets/webpigram.png" alt="" loading="lazy">
           </a>
@@ -135,7 +133,7 @@
           </div>
         </article>
 
-        <article class="card">
+        <article class="card extra">
           <a class="shot" href="https://fin-next-dashboard.vercel.app/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
             <img src="assets/fin-next-dashboard.png" alt="" loading="lazy">
           </a>
@@ -147,7 +145,7 @@
           </div>
         </article>
 
-        <article class="card">
+        <article class="card extra">
           <a class="shot" href="https://github.com/empeje/OfflineShelf/releases" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
             <img src="assets/offlineshelf.png" alt="" loading="lazy">
           </a>
@@ -159,6 +157,7 @@
           </div>
         </article>
       </div>
+      <p class="more-wrap"><button class="btn ghost more" type="button" aria-expanded="false" hidden></button></p>
     </section>
 
     <section class="block" id="research">
@@ -190,36 +189,25 @@
       </ul>
     </section>
 
-    <section class="block" id="works">
-      <h2>Selected Works</h2>
-      <p class="lead">Highlighted tools and modules from the personal software collection.</p>
-
-      <ul class="rows">
-        <li class="row">
-          <div>
-            <span class="t">Telecal &amp; Telecal Bot</span>
-            <p>Telegram-native calendar booking engine calculating real-time free slots from iCal links.</p>
-          </div>
-          <span class="badge">App &amp; Bot</span>
-        </li>
-        <li class="row">
-          <div>
-            <span class="t">PurrSpective</span>
-            <p>Manifest V3 Chrome extension using LLMs for webpage credibility scoring and fact-checking.</p>
-          </div>
-          <span class="badge">Extension</span>
-        </li>
-        <li class="row">
-          <div>
-            <span class="t">Otwarte System Oprogramowania</span>
-            <p>Unified monorepo managing personal polyglot applications, Web3 utilities and dev infrastructure.</p>
-          </div>
-          <span class="badge">Monorepo</span>
-        </li>
-      </ul>
-    </section>
   </main>
 
   <footer>© 2026 Abdu "Códigos" · Personal Software Incubator · <a href="https://mpj.io" target="_blank" rel="noopener noreferrer">mpj.io</a></footer>
+
+  <script>
+    // Progressive enhancement: without JS every card is visible.
+    (function () {
+      var extras = document.querySelectorAll('.card.extra');
+      var btn = document.querySelector('.more');
+      if (!extras.length || !btn) return;
+      function set(open) {
+        extras.forEach(function (c) { c.hidden = !open; });
+        btn.setAttribute('aria-expanded', open);
+        btn.textContent = open ? 'Show fewer' : 'Show ' + extras.length + ' more projects';
+      }
+      btn.hidden = false;
+      set(false);
+      btn.addEventListener('click', function () { set(btn.getAttribute('aria-expanded') !== 'true'); });
+    })();
+  </script>
 </body>
 </html>

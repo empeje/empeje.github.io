@@ -63,6 +63,9 @@ h3 { font-size: 1.05rem; margin: 0 0 8px; }
 /* gallery: cards separated by 1px rules */
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 28px; }
 .card { background: var(--bg); display: flex; flex-direction: column; }
+.card[hidden] { display: none; }
+.more-wrap { margin: 20px 0 0; text-align: center; }
+.more { cursor: pointer; }
 .shot { display: block; border-bottom: 1px solid var(--line); background: var(--wash); aspect-ratio: 16 / 10; overflow: hidden; }
 .shot img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top left; transition: transform .25s ease; }
 .card:hover .shot img { transform: scale(1.03); }
@@ -79,7 +82,7 @@ h3 { font-size: 1.05rem; margin: 0 0 8px; }
 .state.sub { border: 1px solid var(--soft); color: var(--muted); }
 
 /* selected works rows */
-.rows { list-style: none; padding: 0; margin: 28px 0 0; border-bottom: 1px solid var(--line); }
+.rows { list-style: none; padding: 0; margin: 28px 0 0; }
 .row { display: grid; grid-template-columns: 1fr auto; gap: 16px; padding: 18px 0; border-top: 1px solid var(--line); align-items: baseline; }
 .row .t { font-weight: 700; }
 a.t { text-decoration: none; }
