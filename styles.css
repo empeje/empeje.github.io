@@ -120,3 +120,54 @@ a.t:hover { color: var(--accent); }
 @media (max-width: 560px) {
   .grid { grid-template-columns: 1fr; }
 }
+
+/* phones */
+@media (max-width: 600px) {
+  body { font-size: 14px; overflow-wrap: break-word; }
+  .wrap, main { padding-left: 16px; padding-right: 16px; }
+
+  /* announcement: bigger dismiss target, keep text clear of it */
+  .announce .wrap { padding-right: 52px; padding-top: 8px; padding-bottom: 8px; }
+  .announce p { font-size: 11px; letter-spacing: .05em; }
+  .announce a { display: inline-block; padding: 6px 0; }
+  .announce-x { right: 4px; width: 44px; height: 44px; padding: 0; font-size: 26px; }
+
+  /* header: brand on the left, links on one scrollable-free row */
+  .bar { gap: 8px 12px; padding-top: 10px; padding-bottom: 10px; }
+  nav { gap: 0 4px; width: 100%; justify-content: space-between; }
+  nav a { padding: 12px 6px; font-size: 11px; letter-spacing: .05em; }
+  nav a.btn.small { padding: 12px 12px; }
+
+  /* hero */
+  .hero { padding: 32px 0 36px; gap: 28px; }
+  .meta i { display: block; width: 0; height: 0; margin: 0; }
+  .meta span, .meta { line-height: 1.8; }
+  .cta .btn { flex: 1 1 100%; text-align: center; padding: 16px 20px; }
+  .comic { margin: 0 auto; max-width: 100%; }
+
+  /* stats: two columns with rules on every cell */
+  .stats { margin: 0 -16px; grid-template-columns: 1fr 1fr; }
+  .stat { padding: 16px; border-left: 1px solid var(--line); border-top: 1px solid var(--line); }
+  .stat:nth-child(odd) { border-left: 0; }
+  .stat:nth-child(-n+2) { border-top: 0; }
+  .stat b { font-size: 2rem; }
+
+  .block { padding: 36px 0; }
+  .card-body { padding: 16px; }
+  .card .go { display: inline-block; padding: 10px 0; }
+  .card h3 a { display: inline-block; padding: 2px 0; }
+  .more { width: 100%; text-align: center; padding: 16px; }
+  .more-wrap { margin-top: 16px; }
+
+  /* research rows: badge above the text instead of squeezing it */
+  .row { grid-template-columns: 1fr; gap: 8px; }
+  .row .badge { grid-row: 1; justify-self: start; }
+  a.t { display: inline-block; padding: 4px 0; }
+
+  footer { padding: 20px 16px; line-height: 1.8; }
+  footer a { display: inline-block; padding: 10px 6px; }
+}
+
+@media (hover: none) {
+  .card:hover .shot img { transform: none; }
+}
