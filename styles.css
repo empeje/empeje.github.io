@@ -61,7 +61,7 @@ h3 { font-size: 1.05rem; margin: 0 0 8px; }
 .stats + .block { border-top: 0; }
 
 /* gallery: cards separated by 1px rules */
-.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 28px; }
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 28px; }
 .card { background: var(--bg); display: flex; flex-direction: column; }
 .shot { display: block; border-bottom: 1px solid var(--line); background: var(--wash); aspect-ratio: 16 / 10; overflow: hidden; }
 .shot img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top left; transition: transform .25s ease; }
@@ -90,11 +90,14 @@ h3 { font-size: 1.05rem; margin: 0 0 8px; }
 .closing h2 { margin-bottom: 8px; }
 .closing .cta { justify-content: center; }
 
+@media (max-width: 1000px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}
+
 @media (max-width: 860px) {
   .hero { grid-template-columns: 1fr; gap: 36px; padding: 44px 0; }
   .block { padding: 44px 0; }
   .stat { padding: 16px 24px; }
-  .grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 560px) {
