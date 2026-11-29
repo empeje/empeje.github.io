@@ -61,7 +61,7 @@ h3 { font-size: 1.05rem; margin: 0 0 8px; }
 .stats + .block { border-top: 0; }
 
 /* gallery: cards separated by 1px rules */
-.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 28px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 28px; }
 .card { background: var(--bg); display: flex; flex-direction: column; }
 .shot { display: block; border-bottom: 1px solid var(--line); background: var(--wash); aspect-ratio: 16 / 10; overflow: hidden; }
 .shot img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top left; transition: transform .25s ease; }
@@ -82,6 +82,8 @@ h3 { font-size: 1.05rem; margin: 0 0 8px; }
 .rows { list-style: none; padding: 0; margin: 28px 0 0; border-bottom: 1px solid var(--line); }
 .row { display: grid; grid-template-columns: 1fr auto; gap: 16px; padding: 18px 0; border-top: 1px solid var(--line); align-items: baseline; }
 .row .t { font-weight: 700; }
+a.t { text-decoration: none; }
+a.t:hover { color: var(--accent); }
 .row p { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
 .badge { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; padding: 3px 10px; background: var(--accent); color: #fff; white-space: nowrap; }
 
@@ -92,6 +94,8 @@ h3 { font-size: 1.05rem; margin: 0 0 8px; }
 
 @media (max-width: 1000px) {
   .grid { grid-template-columns: repeat(2, 1fr); }
+  /* an odd last card spans the row so no empty cell shows the rule colour */
+  .card:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 
 @media (max-width: 860px) {
