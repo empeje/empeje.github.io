@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Abdu "Códigos" — Portfolio & Incubator Projects</title>
-  <meta name="description" content="Personal portfolio and incubator projects of Abdu "Códigos". Engineer @ Booking.com's FareHarbor · AI & ML Consultant.">
+  <title>Abdu "Códigos" — Experimental Projects & Incubator</title>
+  <meta name="description" content="Personal software incubator and experimental laboratory of Abdu "Códigos". Engineer @ Booking.com's FareHarbor · AI & ML Consultant.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -14,10 +14,15 @@
         <h1 class="name">Abdu "Códigos"</h1>
         <p class="handle">Engineer @ Booking.com's FareHarbor · AI & ML Consultant</p>
       </div>
-      <p class="bio">
-        Exploring personal software, distributed systems, and digital craftsmanship. Building tools that empower individuals and sharing knowledge along the way.
-      </p>
+
+      <div class="notice-banner">
+        <strong>🧪 Laboratory Note:</strong> This site serves specifically as an incubator for my personal software experiments, research, and drafts. For my main personal site, background, and writings, visit <a href="https://mpj.io" target="_blank" rel="noopener noreferrer">mpj.io</a>.
+      </div>
+
       <div class="links">
+        <a href="https://mpj.io" target="_blank" rel="noopener noreferrer" class="link-btn primary">
+          Visit mpj.io →
+        </a>
         <a href="https://github.com/empeje" target="_blank" rel="noopener noreferrer" class="link-btn">
           <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
             <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
@@ -34,90 +39,127 @@
     </header>
 
     <main>
-      <!-- Incubator Projects Section -->
+      <!-- Incubator Projects Gallery -->
       <section class="section">
         <div class="section-title-wrap">
-          <h2 class="section-title">Incubator Projects</h2>
-          <span class="badge badge-accent">Focus</span>
+          <h2 class="section-title">Incubator Gallery</h2>
+          <span class="badge badge-accent">Active Focus</span>
         </div>
-        <p class="section-desc">Actively cultivated initiatives, tools, and written works.</p>
+        <p class="section-desc">Visual showcase of experimental projects, digital craftsmanship, and open initiatives.</p>
 
-        <div class="project-grid">
-          <!-- Project 1: my-custom-gpts -->
-          <article class="project-card">
-            <div class="card-header">
-              <span class="pill pill-purple">AI & Prompts</span>
-              <span class="status-indicator live">Live App</span>
+        <div class="gallery-grid">
+          <!-- Card 1: my-custom-gpts -->
+          <article class="gallery-card">
+            <div class="card-preview preview-gpts">
+              <div class="preview-mockup">
+                <div class="mockup-bar">
+                  <span class="mockup-dot"></span>
+                  <span class="mockup-dot"></span>
+                  <span class="mockup-dot"></span>
+                </div>
+                <div class="mockup-content">
+                  <span style="color: #bc8cff;">&gt; prompt = load("architect")</span>
+                  <span style="color: #7ee787;">✓ Generating custom system spec...</span>
+                  <span style="color: #8b949e;">[Status: Production Ready]</span>
+                </div>
+              </div>
             </div>
-            <h3 class="card-title">
-              <a href="https://my-custom-gpts.vercel.app/" target="_blank" rel="noopener noreferrer">
-                Custom GPTs
-                <span class="external-arrow">↗</span>
-              </a>
-            </h3>
-            <p class="card-text">
-              A curated registry and automated documentation engine for specialized Custom GPT prompts — covering software architecture, AI proofreading, spec writing, and developer workflows.
-            </p>
-            <div class="card-footer">
-              <a href="https://my-custom-gpts.vercel.app/" target="_blank" rel="noopener noreferrer" class="card-action">Launch App →</a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="pill pill-purple">AI & Prompts</span>
+                <span class="status-indicator live">Live App</span>
+              </div>
+              <h3 class="card-title">
+                <a href="https://my-custom-gpts.vercel.app/" target="_blank" rel="noopener noreferrer">
+                  Custom GPTs
+                  <span class="external-arrow">↗</span>
+                </a>
+              </h3>
+              <p class="card-text">
+                Curated directory and automated documentation generator for high-leverage Custom GPT prompts — software architecture, AI proofreading, and developer workflows.
+              </p>
+              <div class="card-footer">
+                <a href="https://my-custom-gpts.vercel.app/" target="_blank" rel="noopener noreferrer" class="card-action">Launch Web App →</a>
+              </div>
             </div>
           </article>
 
-          <!-- Project 2: Journey to Personal Software -->
-          <article class="project-card">
-            <div class="card-header">
-              <span class="pill pill-blue">Open Book</span>
-              <span class="status-indicator draft">In Progress</span>
+          <!-- Card 2: Journey to Personal Software -->
+          <article class="gallery-card">
+            <div class="card-preview preview-book">
+              <div class="preview-mockup">
+                <div class="mockup-bar">
+                  <span class="mockup-dot"></span>
+                  <span class="mockup-dot"></span>
+                  <span class="mockup-dot"></span>
+                </div>
+                <div class="mockup-content">
+                  <span style="color: #58a6ff;"># Journey to Personal Software</span>
+                  <span style="color: #e6edf3; font-size: 0.65rem;">"The Return of Craftsmanship to the Digital World"</span>
+                  <span style="color: #d29922; font-size: 0.62rem;">[Chapter 1: Draft in progress...]</span>
+                </div>
+              </div>
             </div>
-            <h3 class="card-title">
-              <a href="https://github.com/empeje/otwarte-system-oprogramowania/tree/master/content/journey-to-personal-software" target="_blank" rel="noopener noreferrer">
-                Journey to Personal Software
-                <span class="external-arrow">↗</span>
-              </a>
-            </h3>
-            <p class="card-text">
-              A free book draft exploring the return of craftsmanship in the digital world. Rethinking how we write, curate, and maintain personal software in an era of off-the-shelf commoditization.
-            </p>
-            <div class="card-footer">
-              <a href="https://github.com/empeje/otwarte-system-oprogramowania/tree/master/content/journey-to-personal-software" target="_blank" rel="noopener noreferrer" class="card-action">Read on GitHub →</a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="pill pill-blue">Open Book</span>
+                <span class="status-indicator draft">In Progress</span>
+              </div>
+              <h3 class="card-title">
+                <a href="https://github.com/empeje/otwarte-system-oprogramowania/tree/master/content/journey-to-personal-software" target="_blank" rel="noopener noreferrer">
+                  Personal Software
+                  <span class="external-arrow">↗</span>
+                </a>
+              </h3>
+              <p class="card-text">
+                An open book project exploring the revival of artisan craftsmanship in programming: designing software made to last, personal utility, and intimate computing.
+              </p>
+              <div class="card-footer">
+                <a href="https://github.com/empeje/otwarte-system-oprogramowania/tree/master/content/journey-to-personal-software" target="_blank" rel="noopener noreferrer" class="card-action">Read on GitHub →</a>
+              </div>
             </div>
           </article>
 
-          <!-- Project 3: Buccaneer System Design Camp -->
-          <article class="project-card">
-            <div class="card-header">
-              <span class="pill pill-green">Education & Systems</span>
-              <span class="status-indicator active">Submodule</span>
+          <!-- Card 3: Buccaneer System Design Camp -->
+          <article class="gallery-card">
+            <div class="card-preview preview-buccaneer">
+              <img src="assets/buccaneer.png" alt="Buccaneer System Design Camp Logo" class="mockup-logo-img">
             </div>
-            <h3 class="card-title">
-              <a href="https://github.com/empeje/buccaneer-system-design-camp" target="_blank" rel="noopener noreferrer">
-                Buccaneer System Design Camp
-                <span class="external-arrow">↗</span>
-              </a>
-            </h3>
-            <p class="card-text">
-              A hands-on system design program for interview performance and real-world architectures, built around repeatable mental models, interactive labs, and weekly peer practice.
-            </p>
-            <div class="card-footer">
-              <a href="https://github.com/empeje/buccaneer-system-design-camp" target="_blank" rel="noopener noreferrer" class="card-action">View Curriculum →</a>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="pill pill-green">Systems Camp</span>
+                <span class="status-indicator active">Submodule</span>
+              </div>
+              <h3 class="card-title">
+                <a href="https://github.com/empeje/buccaneer-system-design-camp" target="_blank" rel="noopener noreferrer">
+                  Buccaneer System Design
+                  <span class="external-arrow">↗</span>
+                </a>
+              </h3>
+              <p class="card-text">
+                An intensive system design training program focused on interview performance, hands-on architectural labs, and the "The Code" repeatable methodology.
+              </p>
+              <div class="card-footer">
+                <a href="https://github.com/empeje/buccaneer-system-design-camp" target="_blank" rel="noopener noreferrer" class="card-action">Explore Program →</a>
+              </div>
             </div>
           </article>
         </div>
       </section>
 
-      <!-- Selected Works / Portfolio Section -->
+      <!-- Selected Works Section -->
       <section class="section">
         <div class="section-title-wrap">
           <h2 class="section-title">Selected Works</h2>
           <span class="badge">Curated</span>
         </div>
-        <p class="section-desc">A selection of tools and applications from the personal software collection.</p>
+        <p class="section-desc">Highlighted tools and modules from the personal software collection.</p>
 
         <div class="curated-list">
           <div class="curated-item">
             <div class="item-main">
               <span class="item-title">Telecal & Telecal Bot</span>
-              <p class="item-desc">Telegram-native calendar engine calculating free slots from iCal links for appointment booking.</p>
+              <p class="item-desc">Telegram-native calendar booking engine calculating real-time free slots from iCal links.</p>
             </div>
             <span class="pill pill-muted">App & Bot</span>
           </div>
@@ -125,7 +167,7 @@
           <div class="curated-item">
             <div class="item-main">
               <span class="item-title">PurrSpective</span>
-              <p class="item-desc">Chrome extension leveraging AI to evaluate webpage credibility, fact-check content, and assess trustworthiness.</p>
+              <p class="item-desc">Manifest V3 Chrome extension utilizing LLMs for webpage credibility scoring and fact-checking.</p>
             </div>
             <span class="pill pill-muted">Extension</span>
           </div>
@@ -133,7 +175,7 @@
           <div class="curated-item">
             <div class="item-main">
               <span class="item-title">Otwarte System Oprogramowania</span>
-              <p class="item-desc">Open monorepo uniting 50+ personal software projects, Web3 utilities, and infrastructure blueprints under a unified Nx workspace.</p>
+              <p class="item-desc">Unified monorepo managing personal polyglot applications, Web3 utilities, and dev infrastructure.</p>
             </div>
             <span class="pill pill-muted">Monorepo</span>
           </div>
@@ -142,7 +184,7 @@
     </main>
 
     <footer class="site-footer">
-      <p>© 2026 Abdu "Códigos" · Crafted with personal software principles.</p>
+      <p>© 2026 Abdu "Códigos" · Personal Software Incubator · Main Site: <a href="https://mpj.io" style="color: var(--accent);">mpj.io</a></p>
     </footer>
   </div>
 </body>
