@@ -10,9 +10,71 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
+  <!--
+    ANNOUNCEMENT BAR. Edit this JSON to change or switch off the highlight at the top of the page.
+      enabled  true/false: master switch
+      id       change it for each new announcement so people who dismissed the last one see the new one
+      text     the message
+      cta      link label (optional)
+      url      destination, must start with http(s)://
+      start    optional YYYY-MM-DD: hidden before this date
+      end      optional YYYY-MM-DD: hidden after this date (inclusive)
+  -->
+  <script type="application/json" id="announcement-config">
+  {
+    "enabled": true,
+    "id": "buccaneer-cohort-0",
+    "text": "New: Buccaneer System Design Camp, a free cohort program. Registration opens January 2027.",
+    "cta": "Join Cohort 0 →",
+    "url": "https://empeje.github.io/buccaneer-system-design-camp/#/join",
+    "end": "2027-02-28"
+  }
+  </script>
+  <script>
+    // Runs before the header is parsed so the bar is in place on first paint (no layout jump).
+    (function () {
+      try {
+        var cfg = document.getElementById('announcement-config');
+        if (!cfg) return;
+        var c = JSON.parse(cfg.textContent);
+        if (!c.enabled || !c.text || !/^https?:\/\//.test(c.url || '')) return;
+        var today = new Date().toISOString().slice(0, 10);
+        if ((c.start && today < c.start) || (c.end && today > c.end)) return;
+        var key = 'announcement-dismissed:' + c.id;
+        try { if (localStorage.getItem(key)) return; } catch (e) {}
+
+        var bar = document.createElement('div');
+        bar.className = 'announce';
+        bar.setAttribute('role', 'region');
+        bar.setAttribute('aria-label', 'Announcement');
+        var wrap = document.createElement('div');
+        wrap.className = 'wrap';
+        var p = document.createElement('p');
+        p.appendChild(document.createTextNode(c.text + ' '));
+        var a = document.createElement('a');
+        a.href = c.url;
+        a.textContent = c.cta || 'Learn more →';
+        p.appendChild(a);
+        var x = document.createElement('button');
+        x.type = 'button';
+        x.className = 'announce-x';
+        x.setAttribute('aria-label', 'Dismiss announcement');
+        x.textContent = '×';
+        x.addEventListener('click', function () {
+          bar.remove();
+          try { localStorage.setItem(key, '1'); } catch (e) {}
+        });
+        wrap.appendChild(p);
+        wrap.appendChild(x);
+        bar.appendChild(wrap);
+        document.body.insertBefore(bar, document.currentScript);
+      } catch (e) { /* a broken announcement must never break the page */ }
+    })();
+  </script>
+
   <header class="top">
     <div class="wrap bar">
       <a class="brand" href="#top" aria-label="Abdu Códigos, home">Abdu <span>"Códigos"</span></a>
