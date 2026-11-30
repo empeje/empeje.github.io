@@ -93,7 +93,6 @@ h3 { font-size: 1.05rem; margin: 0 0 8px; }
 .state.sub { border: 1px solid var(--soft); color: var(--muted); }
 
 /* work cards: text-first variant of the gallery card, no screenshot */
-.grid.two { grid-template-columns: repeat(2, 1fr); }
 .card.work { border-top: 3px solid var(--accent); }
 .card.work p.desc { flex: 0 0 auto; margin-bottom: 14px; }
 .card.work .role { margin: 0 0 12px; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; font-weight: 600; }
@@ -146,7 +145,7 @@ a.t:hover { color: var(--accent); }
 }
 
 @media (max-width: 560px) {
-  .grid, .grid.two { grid-template-columns: 1fr; }
+  .grid { grid-template-columns: 1fr; }
 }
 
 /* phones */
