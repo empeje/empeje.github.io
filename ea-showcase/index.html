@@ -10,7 +10,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="../assets/icons/icon-192.png">
   <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="../styles.css?v=6">
+  <link rel="stylesheet" href="../styles.css?v=8">
 </head>
 <body>
   <header class="top">
@@ -36,7 +36,7 @@
     </section>
 
     <section class="block" id="showcase">
-      <h2>Showcase</h2>
+      <h2>Public documents</h2>
       <p class="lead">Click a card to open the document in Google Docs.</p>
 
       <div class="grid">
@@ -54,8 +54,62 @@
       </div>
       <p class="note" style="margin-top:20px;">More docs and slides coming.</p>
     </section>
+
+    <section class="block" id="contributions">
+      <h2>Work with organizations</h2>
+      <p class="lead">Hands-on contributions to EA and AI safety programs. Not everything produces a public document, so these are written up here instead.</p>
+
+      <div class="grid two">
+        <article class="card work">
+          <div class="card-body">
+            <p class="tag"><span>AI safety research program</span><span class="state wip">Ongoing</span></p>
+            <h3><a href="https://www.aisafety.camp/" target="_blank" rel="noopener noreferrer">AI Safety Camp</a></h3>
+            <p class="role">Project Lead application reviewer</p>
+            <p class="desc">An online, part-time AI safety research program where participants join a project and work on it with a team. I support the people who run it.</p>
+            <ol class="points">
+              <li>Reviewed Project Lead applications and helped applicants narrow their research question, and sharpen its practicality and impact, given the short and remote nature of the program.</li>
+            </ol>
+            <p class="actions">
+              <button class="go more-btn" type="button" data-dialog="work-aisc" hidden>Read more →</button>
+              <a class="go" href="https://www.aisafety.camp/" target="_blank" rel="noopener noreferrer">Visit AI Safety Camp →</a>
+            </p>
+          </div>
+        </article>
+
+        <dialog class="modal" id="work-aisc" aria-labelledby="work-aisc-title">
+          <div class="modal-head">
+            <p class="tag"><span>AI Safety Camp</span><span>Project Lead applications</span></p>
+            <button class="modal-x" type="button" aria-label="Close" data-close>×</button>
+          </div>
+          <h3 id="work-aisc-title">Helping Project Leads sharpen their proposals</h3>
+          <p>AI Safety Camp is an online, part-time AI safety research program. People join a project, and every project is proposed and led by a Project Lead, so the quality of the camp starts with the quality of those applications.</p>
+          <p>I help review the Project Lead applications. Beyond a yes or no, I help applicants improve the proposal itself, in three places.</p>
+          <ul>
+            <li><b>The research question.</b> Narrowing a broad or vague idea into a question a small team can actually answer.</li>
+            <li><b>Practicality.</b> Checking that the plan fits a short, remote, part-time program, with people spread across time zones and limited hours.</li>
+            <li><b>Impact.</b> Asking whether the result, if it works, would matter for AI safety, and cutting scope that does not serve that.</li>
+          </ul>
+          <p>The short, remote format is the reason this matters. A project that would be fine with a full-time, co-located team can stall when it has fewer hours and a distributed group, so scoping it well at the application stage saves the team a lot later.</p>
+          <p class="modal-foot"><a class="go" href="https://www.aisafety.camp/" target="_blank" rel="noopener noreferrer">Visit AI Safety Camp →</a></p>
+        </dialog>
+      </div>
+    </section>
   </main>
 
+
   <footer>© 2026 Abdu "Códigos" · EA Showcase · <a href="../">empeje.github.io</a></footer>
+  <script>
+    // Progressive enhancement: "Read more" buttons stay hidden unless <dialog> is supported.
+    (function () {
+      if (typeof HTMLDialogElement !== 'function') return;
+      document.querySelectorAll('[data-dialog]').forEach(function (btn) {
+        var d = document.getElementById(btn.getAttribute('data-dialog'));
+        if (!d) return;
+        btn.hidden = false;
+        btn.addEventListener('click', function () { d.showModal(); });
+        d.addEventListener('click', function (e) { if (e.target === d || e.target.hasAttribute('data-close')) d.close(); });
+      });
+    })();
+  </script>
 </body>
 </html>

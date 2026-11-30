@@ -92,6 +92,33 @@ h3 { font-size: 1.05rem; margin: 0 0 8px; }
 .state.wip { border: 1px solid var(--fg); color: var(--fg); }
 .state.sub { border: 1px solid var(--soft); color: var(--muted); }
 
+/* work cards: text-first variant of the gallery card, no screenshot */
+.grid.two { grid-template-columns: repeat(2, 1fr); }
+.card.work { border-top: 3px solid var(--accent); }
+.card.work p.desc { flex: 0 0 auto; margin-bottom: 14px; }
+.card.work .role { margin: 0 0 12px; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; font-weight: 600; }
+.card.work .points { margin: 0 0 20px; padding-left: 1.4em; flex: 1; font-size: 14px; }
+.card.work .points li { margin-bottom: 8px; padding-left: 4px; }
+.card.work .points li::marker { color: var(--accent); font-weight: 700; }
+
+.card.work .actions { margin: 0; display: flex; gap: 20px; flex-wrap: wrap; align-items: baseline; }
+button.go { background: none; border: 0; padding: 0; cursor: pointer; font: 600 12px/1.7 var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--accent); }
+button.go:hover { color: var(--fg); }
+
+/* pop-up (native <dialog>) */
+.modal { border: 1px solid var(--line); border-top: 3px solid var(--accent); padding: 24px 28px 28px; width: min(640px, calc(100vw - 32px)); max-height: calc(100vh - 48px); overflow: auto; background: var(--bg); color: var(--fg); font: 15px/1.7 var(--mono); }
+.modal::backdrop { background: rgba(10, 10, 10, .55); }
+.modal-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.modal-head .tag { flex: 1; }
+.modal-x { background: none; border: 0; font: 400 26px/1 var(--mono); cursor: pointer; padding: 4px 8px; margin: -6px -8px 0 0; color: var(--fg); }
+.modal-x:hover { color: var(--accent); }
+.modal h3 { font-size: 1.35rem; margin: 4px 0 14px; }
+.modal p { margin: 0 0 14px; }
+.modal ul { margin: 0 0 14px; padding-left: 1.4em; }
+.modal li { margin-bottom: 8px; }
+.modal li::marker { color: var(--accent); }
+.modal-foot { margin: 20px 0 0 !important; }
+
 /* selected works rows */
 .rows { list-style: none; padding: 0; margin: 28px 0 0; }
 .row { display: grid; grid-template-columns: 1fr auto; gap: 16px; padding: 18px 0; border-top: 1px solid var(--line); align-items: baseline; }
@@ -119,7 +146,7 @@ a.t:hover { color: var(--accent); }
 }
 
 @media (max-width: 560px) {
-  .grid { grid-template-columns: 1fr; }
+  .grid, .grid.two { grid-template-columns: 1fr; }
 }
 
 /* phones */
